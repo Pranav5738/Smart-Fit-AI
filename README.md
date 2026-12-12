@@ -110,13 +110,6 @@ SQL
 - Potential reduction in return rates by **20–30%**  
 - Improved recommendation relevance by **85%+**  
 
----
-
-## Demo  
-
-> Add screenshots or demo video here  
-
-
 
 ---
 
