@@ -24,6 +24,45 @@ It improves the online shopping experience by combining intelligent measurement 
 - Explainable AI panel for transparency  
 - User profiles with measurement tracking  
 
+## Data Science & ML Experiments
+
+The backend includes a reproducible offline Data Science workflow using the
+Rent the Runway portion of the public
+[Clothing Fit Dataset for Size Recommendation](https://www.kaggle.com/datasets/rmisra/clothing-fit-dataset-for-size-recommendation).
+It covers measurement and fit-label EDA, statistical comparisons, and grouped
+cross-validated Logistic Regression, Random Forest, and XGBoost experiments with
+calibration, error analysis, and SHAP explanations.
+
+The dataset target is shopper feedback (`small`, `fit`, `large`), not a
+ground-truth clothing-size label. These experiments do not change the production
+predictor. The source has no brand field, so brand-specific differences cannot
+be evaluated from this dataset. Dataset license, attribution, local download,
+and reproduction instructions are in
+[Backend/training/README.md](Backend/training/README.md); the notebook is
+[Backend/training/fit_feedback_analysis.ipynb](Backend/training/fit_feedback_analysis.ipynb).
+
+### Data Science output previews
+
+These figures preview the workflow using **synthetic smoke-test data only**.
+They are not results from the Rent the Runway dataset. Download the licensed
+dataset and run the workflow above to produce real analysis.
+
+**EDA — fit-label balance, product-size groups, and measurement distributions**
+
+![Synthetic EDA workflow preview](Backend/training/screenshots/eda-preview.png)
+
+**Statistical analysis — confidence intervals and adjusted group comparisons**
+
+![Synthetic statistical-analysis workflow preview](Backend/training/screenshots/statistics-preview.png)
+
+**Model evaluation — grouped holdout metrics and confusion matrix**
+
+![Synthetic model-evaluation workflow preview](Backend/training/screenshots/evaluation-preview.png)
+
+**Explainability — global SHAP importance and a held-out error example**
+
+![Synthetic SHAP workflow preview](Backend/training/screenshots/shap-preview.png)
+
 ---
 
 ## System Architecture  

@@ -93,11 +93,14 @@ python -m uvicorn main:app --reload
 pip install -r requirements-dev.txt
 ```
 
-2. Run API tests:
+2. Run API and Data Science workflow tests:
 
 ```bash
-pytest -q tests
+pytest -q tests training/tests
 ```
+
+The offline fit-feedback analysis, dataset attribution, and reproduction steps
+are documented in [training/README.md](training/README.md).
 
 ## Key Endpoints
 
